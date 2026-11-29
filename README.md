@@ -1,6 +1,6 @@
 # Awesome container security with stars
 
-awesome-container-security [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,384 | 🐛 103 | 📅 2026-09-02[![Travis](https://api.travis-ci.org/kai5263499/awesome-container-security.svg?branch=master)](https://travis-ci.org/kai5263499/awesome-container-security)
+awesome-container-security [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,941 | 🐛 103 | 📅 2026-09-02[![Travis](https://api.travis-ci.org/kai5263499/awesome-container-security.svg?branch=master)](https://travis-ci.org/kai5263499/awesome-container-security)
 
 ***
 
@@ -69,7 +69,7 @@ A collection of container related security resources
 * [Docker bench security](https://github.com/diogomonica/docker-bench-security) ⭐ 22 | 🐛 0 | 🌐 Shell | 📅 2015-07-30 - One of the first security linting utility for Docker
 * Automated security profiling for Docker image
 
-### [Buildah](https://github.com/containers/buildah) ⭐ 9,207 | 🐛 246 | 🌐 Go | 📅 2026-11-28
+### [Buildah](https://github.com/containers/buildah) ⭐ 9,209 | 🐛 247 | 🌐 Go | 📅 2026-11-28
 
 * [Introduction](http://www.projectatomic.io/blog/2017/06/introducing-buildah/)
 * Docker image building framework
@@ -99,7 +99,7 @@ A collection of container related security resources
 * [anchore-cli](https://github.com/anchore/anchore-cli) ⚠️ Archived
 * Free image scanning service with a commercial offering similar to Docker Cloud
 
-### [vens](https://github.com/venslabs/vens) ⭐ 26 | 🐛 49 | 🌐 Go | 📅 2026-11-27
+### [vens](https://github.com/venslabs/vens) ⭐ 26 | 🐛 46 | 🌐 Go | 📅 2026-11-29
 
 * Prioritize vulnerabilities by real risk, not just CVSS. Takes a Trivy or Grype scan and scores each CVE based on your system's actual context.
 
@@ -123,13 +123,13 @@ A collection of container related security resources
 
 * Read-only checker for PHP CVE-2026-109618/109619 (php2shell) that runs on the host and inside every running Docker container, finding vulnerable PHP that host package checks miss. CI-friendly exit codes.
 
-### [Draugr](https://github.com/draugr-dev/draugr) ⭐ 30 | 🐛 55 | 🌐 Go | 📅 2026-11-28
+### [Draugr](https://github.com/draugr-dev/draugr) ⭐ 30 | 🐛 54 | 🌐 Go | 📅 2026-11-29
 
 * Scans container images with Trivy (Grype opt-in) alongside dependency, secrets, SAST and IaC scanners, all configured in one YAML descriptor.
 * Ranks each finding P1 to P4 by severity and by the exposure and criticality declared for the component that ships the image. Signals turned on in the descriptor move the severity: a CVE on CISA's KEV list or a malicious package goes straight to critical, and a high EPSS score raises a finding one band.
 * Turns findings into actions grouped by the work: bump a dependency, wait for a release, rotate a credential and so on, each with the number of findings it clears.
 
-### [Stackurity](https://github.com/stackurity/stackurity) ⭐ 10 | 🐛 18 | 🌐 Go | 📅 2026-11-28
+### [Stackurity](https://github.com/stackurity/stackurity) ⭐ 10 | 🐛 20 | 🌐 Go | 📅 2026-11-29
 
 * Open-source (Apache-2.0), self-hosted software inventory and vulnerability management. Inventories container images from a registry reference with the bundled Syft (no Docker daemon needed), the images of running Docker containers through an opt-in host agent, and the images Kubernetes workloads run, by digest, through a read-only in-cluster reporter.
 * Matches components against OSV and distribution advisories, flags end-of-life OS and runtime versions, and prioritises findings using CISA KEV, EPSS and whether a workload is exposed outside the cluster.
@@ -161,7 +161,7 @@ A collection of container related security resources
 * [Project Atomic](https://www.projectatomic.io/) - RedHat's complete container solution with strong built-in security
 * [Docker Cloud](https://hub.docker.com) - Continuous scanning of images along with a trust mechanism
 
-- [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 113 | 🌐 TypeScript | 📅 2026-11-28 - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
+- [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-29 - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ***
 
@@ -181,7 +181,7 @@ A collection of container related security resources
 
 * Comprehensive guide from Google engineers on securing and isolating containers
 
-### [gVisor](https://github.com/google/gvisor) ⭐ 20,149 | 🐛 1,210 | 🌐 Go | 📅 2026-11-28
+### [gVisor](https://github.com/google/gvisor) ⭐ 20,156 | 🐛 1,213 | 🌐 Go | 📅 2026-11-29
 
 * User-space kernel designed to provide better isolation/sandboxing of containers
 
@@ -189,7 +189,7 @@ A collection of container related security resources
 
 * gVisor-isolated runtime that sandboxes AI agent tool-calls, with an approval gateway, encrypted task queues, and signed, attested builds
 
-### [Cilium](https://github.com/cilium/cilium) ⭐ 25,931 | 🐛 1,059 | 🌐 Go | 📅 2026-11-28
+### [Cilium](https://github.com/cilium/cilium) ⭐ 25,938 | 🐛 1,066 | 🌐 Go | 📅 2026-11-29
 
 * Network policy enforcement based on eBPF
 * [Cilium - Container Security and Networking Using BPF and XDP - Thomas Graf, Covalent](https://www.youtube.com/watch?v=CcGtDMm1SJA) - Presentation of Cilium by its creator
@@ -202,7 +202,7 @@ A collection of container related security resources
 
 * Security enforcement for [Flannel](https://github.com/coreos/flannel) ⭐ 9,569 | 🐛 21 | 🌐 Go | 📅 2026-11-24 SDN
 
-### [Kube2IAM](https://github.com/jtblin/kube2iam) ⭐ 2,041 | 🐛 14 | 🌐 HTML | 📅 2026-05-08
+### [Kube2IAM](https://github.com/jtblin/kube2iam) ⭐ 2,040 | 🐛 14 | 🌐 HTML | 📅 2026-05-08
 
 * Apply Amazon Identity Management roles to Kubernetes Pods
 
@@ -239,9 +239,9 @@ A collection of container related security resources
 
 * CLI tool for running coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with workspace snapshot isolation, egress control, and MCP authorization
 
-### [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ⭐ 932 | 🐛 57 | 🌐 Python | 📅 2026-11-28
+### [Tracekit](https://github.com/Cygnux-Labs/Tracekit) ⭐ 977 | 🐛 72 | 🌐 Python | 📅 2026-11-29
 
-* [Tracekit with Kubernetes agent-sandbox](https://github.com/Cygnux-Labs/Tracekit/wiki/Integrations-Agent-Sandbox) ⭐ 932 | 🐛 57 | 🌐 Python | 📅 2026-11-28 - The signer runs in its own namespace, and the agent's run still verifies after its Sandbox is deleted
+* [Tracekit with Kubernetes agent-sandbox](https://github.com/Cygnux-Labs/Tracekit/wiki/Integrations-Agent-Sandbox) ⭐ 977 | 🐛 72 | 🌐 Python | 📅 2026-11-29 - The signer runs in its own namespace, and the agent's run still verifies after its Sandbox is deleted
 * Records AI agents' tool calls from outside the agent's container: a signer in a sidecar with its own uid, or a central service agents reach with their projected service-account tokens, allows, denies or holds each call for a person and signs every call and decision into a hash-chained log that verifies offline
 
 ### [Mudroom](https://github.com/Kernel-Hunter/mudroom) ⭐ 22 | 🐛 0 | 🌐 Swift | 📅 2026-11-01
@@ -304,7 +304,7 @@ A collection of container related security resources
 
 ### [Getting towards real sandbox containers](https://blog.jessfraz.com/post/getting-towards-real-sandbox-containers/)
 
-### [Bubblewrap](https://github.com/containers/bubblewrap) ⭐ 9,658 | 🐛 220 | 🌐 C | 📅 2026-11-25
+### [Bubblewrap](https://github.com/containers/bubblewrap) ⭐ 9,666 | 🐛 220 | 🌐 C | 📅 2026-11-25
 
 ### [Subgraph](https://subgraph.com/)
 
@@ -324,7 +324,7 @@ A collection of container related security resources
 
 * From the intro: "We've been tracking an organized attack campaign that targets misconfigured open Docker Daemon API ports. This persistent campaign has been going on for months, with thousands of attempts taking place nearly on a daily basis."
 
-### [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,319 | 🐛 6 | 🌐 Python | 📅 2026-11-22
+### [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,322 | 🐛 6 | 🌐 Python | 📅 2026-11-22
 
 * Open-source autonomous AI pentest platform with offensive coverage of containers and Kubernetes, orchestrating 80+ tools with an evidence trail per finding
 
@@ -358,7 +358,7 @@ A collection of container related security resources
 
 * Outlines an interesting spear-phishing attack on image maintainers
 
-### [Docker Scan](https://github.com/cr0hn/dockerscan) ⭐ 1,731 | 🐛 7 | 🌐 Go | 📅 2026-11-28
+### [Docker Scan](https://github.com/cr0hn/dockerscan) ⭐ 1,730 | 🐛 7 | 🌐 Go | 📅 2026-11-29
 
 * Image scanning system with a red-team focus of exploitation
 
@@ -384,7 +384,7 @@ A collection of container related security resources
 
 * Fairly old but a great idea for platform to build honeypots
 
-### [Krawl](https://github.com/BlessedRebuS/Krawl) ⭐ 841 | 🐛 4 | 🌐 Python | 📅 2026-11-28
+### [Krawl](https://github.com/BlessedRebuS/Krawl) ⭐ 844 | 🐛 4 | 🌐 Python | 📅 2026-11-28
 
 * Web honeypot shipped as a container image, with fake login pages and canary tokens
 
@@ -408,7 +408,7 @@ A collection of container related security resources
 
 ### [Capability based sandboxing](https://archive.fosdem.org/2016/schedule/event/capsicum/)
 
-* [Awesome Object Capabilities](https://github.com/dckc/awesome-ocap) ⭐ 416 | 🐛 43 | 🌐 Python | 📅 2026-11-15 - A language-level implementation of the capability based sandboxing methodology
+* [Awesome Object Capabilities](https://github.com/dckc/awesome-ocap) ⭐ 416 | 🐛 44 | 🌐 Python | 📅 2026-11-29 - A language-level implementation of the capability based sandboxing methodology
 * [Linux port of Capsicum](https://github.com/google/capsicum-linux) ⚠️ Archived related to this [LWN post](https://lwn.net/Articles/604287/)
 * The author presents the intreaging notion of applying the microservices approach to containers where you divide an application apart by capabilities
 
@@ -463,6 +463,10 @@ A collection of container related security resources
 
 ### [Podman Checkpoint CVE: How a Sandbox Bypass Works](https://devtoolhub.com/podman-checkpoint-cve-sandbox-bypass/)
 
+### [Docker vs. Podman vs. Plain systemd: The Choice Is Who Holds Root](https://www.grep.tips/articles/docker-vs-podman-vs-systemd)
+
+* Compares Docker's root daemon and docker group, rootless and daemonless Podman with Quadlet, and systemd-nspawn by who holds root and what each gives up
+
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
